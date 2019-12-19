@@ -6,3 +6,6 @@ Latest fourprobe code:
 
 https://gist.github.com/dwblair/7af1008f868b84a13e601a6d63995129
 
+Nice reference on timers:
+
+https://medium.com/@nebsp/smoothly-changing-a-timers-frequency-on-the-arduino-zero-1f6cd285369a

@@ -13,3 +13,7 @@ https://medium.com/@nebsp/smoothly-changing-a-timers-frequency-on-the-arduino-ze
 ## MUX
 
 ADG704: https://www.analog.com/media/en/technical-documentation/data-sheets/ADG704.pdf
+
+## Timer code for M4
+
+https://github.com/Dennis-van-Gils/SAMD51_InterruptTimer

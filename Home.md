@@ -13,9 +13,9 @@ Welcome to the four-probe wiki!
 
 ADG704: https://www.analog.com/media/en/technical-documentation/data-sheets/ADG704.pdf
 
-## Charge injection and switches
+## Charge injection / switches
 
-https://www.analog.com/en/analog-dialogue/articles/ask-the-applications-engineer-26.html
+Ask the Applications Engineer: https://www.analog.com/en/analog-dialogue/articles/ask-the-applications-engineer-26.html
 
 
 

@@ -1,5 +1,16 @@
 Welcome to the four-probe wiki!
 
+
+## notes
+
+FFT on feather:
+
+https://github.com/adafruit/Adafruit_ZeroFFT
+
+Sine wave from feather:
+
+https://blog.adafruit.com/2019/07/18/feather-m0-sine-wave-generator-using-zerodma-adafruit-feather-zerodma-microchipmakes/
+
 ## Firmware
 
 - Latest fourprobe code: https://gist.github.com/dwblair/7af1008f868b84a13e601a6d63995129

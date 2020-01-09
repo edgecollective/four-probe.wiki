@@ -1,5 +1,9 @@
 Welcome to the four-probe wiki!
 
+## timer on M4
+
+https://github.com/Dennis-van-Gils/SAMD51_InterruptTimer
+
 
 ## notes
 
